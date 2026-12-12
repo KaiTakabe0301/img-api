@@ -1,7 +1,9 @@
 version: "3.8"
 services:
   localstack:
-    image: localstack/localstack:3
+    image: img-api-localstack:3-ca20261212
+    build:
+      context: ./docker/localstack
     container_name: localstack
     ports:
       - "4566:4566" # すべてのサービス
